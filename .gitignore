@@ -1,0 +1,15 @@
+# NEVER commit the private key
+chorusmesh_private.pem
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+.env
+
+# Trial tracking
+.chorusmesh_trial
