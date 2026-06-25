@@ -41,7 +41,13 @@ from cryptography.hazmat.primitives.serialization import load_pem_public_key
 # tools/generate_keypair.py
 # ---------------------------------------------------------------------------
 _PUBLIC_KEY_PEM = b"""-----BEGIN PUBLIC KEY-----
-REPLACE_WITH_YOUR_RSA_PUBLIC_KEY_AFTER_RUNNING_tools/generate_keypair.py
+MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtbJlwedHT4F1sO9Ugm9I
+qmNfcB/sKsAWyzkecQTrulStbhZ5hYTmYTcq+uEqWsp+BNH6nSlzdmaS7g6lJbTw
+cu3JJRjkdUpX4jWBpJzkZx85CTCcTWwZYtkGuvAir6tiSdAmiEheSQVEFYYe+sR7
+/YgXjH7W579tCDb44Bwba1G6LHgsuEraOQhObm/gasBFKMWhKhzJgcAo4yGefewS
+I9zvjWyjaD0VU5lOcZV3N3gjc9yNdj9vY2AEKsJGPp2BZd0o7u/LNTQNn1L6lMO+
+YjeTtp4RLhPFk86LupLrds703kM6R1q0HLfILweQXOSSBtTW+EJyidW+oAiokwhX
+FwIDAQAB
 -----END PUBLIC KEY-----
 """
 
