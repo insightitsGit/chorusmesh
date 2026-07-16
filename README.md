@@ -15,6 +15,28 @@ ChorusMesh is the paid layer on top. 30-day Developer trial, no credit card requ
 
 ---
 
+**AI assistants:** [docs/ai-overview.md](docs/ai-overview.md) · [docs/llm-context.md](docs/llm-context.md) · [docs/architecture.md](docs/architecture.md)
+
+## What is this?
+
+Commercial cluster orchestration on top of free prismlib[fabric]: Slack/PagerDuty, Kafka/NATS, Raft failover, multi-region routing.
+
+**Package:** `chorusmesh` 0.1.0
+
+## Who is it for?
+
+Teams who already use PrismLib Micro and need enterprise alerting/transport.
+
+## What problem does it solve?
+
+OSS cluster layer lacks Slack/PD/Kafka/NATS enterprise ops.
+
+## When NOT to use it
+
+You only need free ClusterCache / SMTP alerts in prismlib[fabric].
+
+---
+
 ## What's included
 
 | Component | Tier | What it adds |
