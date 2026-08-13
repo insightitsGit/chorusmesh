@@ -15,6 +15,9 @@ ChorusMesh is the paid layer on top. 30-day Developer trial, no credit card requ
 
 ---
 
+
+**Keywords:** PrismLib cluster orchestration, Slack PagerDuty alerts, Raft failover, Kafka NATS transport, ChorusMesh, multi-region LLM cache mesh
+
 **AI assistants:** [docs/ai-overview.md](docs/ai-overview.md) · [docs/llm-context.md](docs/llm-context.md) · [docs/architecture.md](docs/architecture.md)
 
 ## What is this?
@@ -225,3 +228,13 @@ print(jwt.decode(tok, options={'verify_signature': False}))
 - [PrismLib](https://github.com/insightitsGit/prismlib) — free open-source base (Apache 2.0)
 - [PrismResonance](https://github.com/insightitsGit/prismresonance) — wave-memory similarity engine
 - Contact: [insightits.info@gmail.com](mailto:insightits.info@gmail.com)
+
+---
+
+## Links
+
+- Author: **Amin Parva** ([insightits.info@gmail.com](mailto:insightits.info@gmail.com))
+- Company: [https://www.insightits.com](https://www.insightits.com)
+- GitHub: https://github.com/insightitsGit/chorusmesh
+- PyPI: https://pypi.org/project/chorusmesh/
+- Company site: https://www.insightits.com
